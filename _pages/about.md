@@ -42,7 +42,7 @@ redirect_from:
         I got my BSc in Electrical, Electronic, and Computer Engineering in July 2019 with mark 110/110, and my MSc with honors in Computer Engineering, Artificial Intelligence and Cybersecurity in July 2021 from the University of Cagliari. In November 2021 I started my PhD at the Sapienza University of Rome in the context of the National PhD-AI program. I obtained my PhD with honors in January 2025 discussing the thesis titled <em>Adversarial Pruning: Improving Evaluations and Methods</em>, supervised by Prof. Battista Biggio.
       </p>
       <p>
-        During my PhD, I have been a visiting student at the Karlsruhe Institute for Technology, Germany, supervised by Prof. Christian Wressnegger. I serve as a reviewer for conferences including NeurIPS, ICLR, AAAI, USENIX, and ACM CCS, and journals including Pattern Recognition, Neurocomputing, Machine Learning, and IEEE TIFS.
+        From September to October 2026, I was a Visiting Researcher at the Bau Lab at Northeastern University, working with Prof. David Bau. During my PhD, I have been a visiting student at the Karlsruhe Institute for Technology, Germany, supervised by Prof. Christian Wressnegger. I serve as a reviewer for conferences including NeurIPS, ICLR, AAAI, USENIX, and ACM CCS, and journals including Pattern Recognition, Neurocomputing, Machine Learning, and IEEE TIFS.
       </p>
       <div class="about-links">
         <a href="mailto:{{ site.author.email }}" class="about-link">
@@ -126,6 +126,7 @@ redirect_from:
 
     <h3>Work Experience</h3>
     <ul>
+      <li><strong>09/2026 - 10/2026: Visiting Researcher</strong>, Bau Lab, Northeastern University, with Prof. David Bau.</li>
       <li><strong>12/2024 - 02/2025: AI Security Consultant</strong>, Consulthink, Rome, Italy. Project report on Secure AI strategies.</li>
       <li><strong>06/2024 - 07/2024: Consultant</strong>, Smeralda Computing &amp; Ass. S.r.l., Sassari, Italy. Project report: "Kentos" of the Autonomous Region of Sardinia.</li>
       <li><strong>03/2024 - 06/2024: Newspaper</strong>, L'Unione Sarda, Cagliari, Italy. Magazine articles on AI ethics.</li>
